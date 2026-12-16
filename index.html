@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Afnan Rahman — Visual Designer & Web Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">Afnan Rahman<span class="dot">.</span></a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#portfolio">Work</a></li>
+          <li><a href="#background">Background</a></li>
+          <li><a href="#contact" class="nav-cta">Hire Me</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <div class="availability-pill">
+          <span class="status-dot"></span>
+          Available for Freelance & Select Projects
+        </div>
+        <h1>Designing <span class="highlight">distinctive visuals</span> & clean websites that earn trust.</h1>
+        <p class="role-line">Focused on <strong id="dynamicRole">Brand Identity & Print Layouts</strong></p>
+        <p class="subtitle">
+          I'm <strong>Afnan Rahman</strong>—a Visual Designer and Computer Science undergraduate combining print precision with modern web development to help businesses stand out.
+        </p>
+        <div class="hero-buttons">
+          <a href="#portfolio" class="btn primary">View Selected Work</a>
+          <a href="#contact" class="btn secondary">Start a Conversation</a>
+        </div>
+      </div>
+
+      <!-- Professional Highlights Card -->
+      <aside class="hero-card">
+        <div class="card-header">
+          <span class="card-eyebrow">Profile Snapshot</span>
+          <h3>Afnan Rahman</h3>
+          <p>Dhaka, Bangladesh • GMT+6</p>
+        </div>
+        <ul class="snapshot-list">
+          <li>
+            <span class="snap-label">Discipline</span>
+            <span class="snap-value">Graphic Design & Web Dev</span>
+          </li>
+          <li>
+            <span class="snap-label">Education</span>
+            <span class="snap-value">B.Sc. in CSE (Pursuing, UITS)</span>
+          </li>
+          <li>
+            <span class="snap-label">Primary Stack</span>
+            <span class="snap-value">Photoshop, HTML/CSS/JS, WordPress</span>
+          </li>
+          <li>
+            <span class="snap-label">Turnaround</span>
+            <span class="snap-value">Fast, Iterative & Print-Ready</span>
+          </li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Capabilities</span>
+        <h2>What I Can Build For You</h2>
+        <p>End-to-end visual assets and responsive web builds tailored to your brand</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-num">01</div>
+          <h3>Website Design & Development</h3>
+          <p>Clean, responsive portfolios, landing pages, and WordPress websites built with structured HTML, CSS, and JavaScript.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-num">02</div>
+          <h3>Corporate ID & Business Cards</h3>
+          <p>Print-ready front & back employee ID cards, loyalty cards, and executive visiting cards with balanced typography.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-num">03</div>
+          <h3>Menus, Flyers & Brand Visuals</h3>
+          <p>Custom café/bakery menus, logos, and social media graphics crafted in Adobe Photoshop and Canva.</p>
+        </div>
+      </div>
+
+      <div class="tools-strip">
+        <span>Tools & Technologies:</span>
+        <div class="tool-tags">
+          <span>Adobe Photoshop</span>
+          <span>Canva</span>
+          <span>HTML5 & CSS3</span>
+          <span>JavaScript</span>
+          <span>WordPress</span>
+          <span>Microsoft Azure AI</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio Section -->
+  <section class="portfolio" id="portfolio">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Portfolio</span>
+        <h2>Selected Client & Studio Work</h2>
+        <p>Click any project card to inspect the full-resolution layout</p>
+      </div>
+
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="cards">ID & Business Cards</button>
+        <button class="filter-btn" data-filter="menu">Menu & Print</button>
+      </div>
+
+      <div class="portfolio-grid">
+        <!-- Item 1 -->
+        <article class="portfolio-item" data-category="cards">
+          <div class="img-wrap">
+            <img src="images/id-card.jpg" alt="Vertical Employee ID Card Design" />
+            <span class="zoom-hint">Click to Expand</span>
+          </div>
+          <div class="item-info">
+            <div class="meta-row">
+              <span class="tag">Corporate Identity</span>
+              <span class="tool-used">Adobe Photoshop</span>
+            </div>
+            <h3>Vertical Employee ID Card</h3>
+            <p>Front & back corporate identification layout featuring structured hierarchy, photo framing, and print-safe margins.</p>
+          </div>
+        </article>
+
+        <!-- Item 2 -->
+        <article class="portfolio-item" data-category="menu">
+          <div class="img-wrap">
+            <img src="images/cocoa-cloud-menu.jpg" alt="Cocoa Cloud Bakery Menu" />
+            <span class="zoom-hint">Click to Expand</span>
+          </div>
+          <div class="item-info">
+            <div class="meta-row">
+              <span class="tag">Menu & Print</span>
+              <span class="tool-used">Photoshop & Illustration</span>
+            </div>
+            <h3>Cocoa Cloud — Bakery Menu</h3>
+            <p>Custom dessert pricing menu with cohesive pastel branding, readable item grouping, and themed illustrations.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Background & Certifications Section -->
+  <section class="background-sec" id="background">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Credentials</span>
+        <h2>Professional Background & Certifications</h2>
+        <p>Ongoing engineering studies paired with verified industry courses</p>
+      </div>
+
+      <div class="credentials-grid">
+        <!-- Academic Card -->
+        <div class="cred-card featured-cred">
+          <span class="cred-badge">Current Studies</span>
+          <h3>B.Sc. in Computer Science & Engineering (Pursuing)</h3>
+          <p class="cred-org">University of Information Technology and Sciences (UITS)</p>
+          <p class="cred-desc">
+            Currently pursuing my undergraduate degree in CSE, developing structured problem-solving, web basics, and technical precision for design and web projects.
+          </p>
+        </div>
+
+        <!-- Certifications Stack -->
+        <div class="cert-stack">
+          <div class="cred-card">
+            <span class="cred-date">June 2026 • Coursera</span>
+            <h3>Build a Free Website with WordPress</h3>
+            <p class="cred-desc">Website setup, layout customization, and publishing workflows.</p>
+          </div>
+
+          <div class="cred-card">
+            <span class="cred-date">June 2026 • Coursera</span>
+            <h3>Graphic Design: Pop Your LinkedIn with 3D Effect Using Canva</h3>
+            <p class="cred-desc">Visual composition, depth effects, and personal branding graphics.</p>
+          </div>
+
+          <div class="cred-card">
+            <span class="cred-date">May 2026 • Microsoft Learn</span>
+            <h3>Get Started with AI in Azure</h3>
+            <p class="cred-desc">Foundational cloud AI concepts and modern digital workflows.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / CTA Section -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact-card">
+        <span class="eyebrow light">Let's Work Together</span>
+        <h2>Have a design or website project in mind?</h2>
+        <p>Send your requirements directly via email or invite me to your project on Freelancer or Upwork.</p>
+
+        <div class="email-row">
+          <span id="emailText">afnan.dhakabd@gmail.com</span>
+          <button type="button" class="copy-btn" id="copyEmailBtn">Copy Email</button>
+        </div>
+
+        <div class="social-links">
+          <a href="https://www.freelancer.com/u/AFNAN824" target="_blank" rel="noopener noreferrer" class="profile-link">
+            Hire on Freelancer.com &rarr;
+          </a>
+          <a href="https://www.upwork.com/freelancers/~0189575ce4a8aa83d3?mp_source=share" target="_blank" rel="noopener noreferrer" class="profile-link">
+            Hire on Upwork &rarr;
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Image Preview Modal -->
+  <div class="modal" id="imageModal">
+    <span class="close-modal" id="closeModal">&times;</span>
+    <img class="modal-content" id="modalImg" alt="Project Full Preview" />
+  </div>
+
+  <footer>
+    <div class="container footer-row">
+      <p>&copy; 2026 Afnan Rahman. All rights reserved.</p>
+      <p>Designed & Built by Afnan Rahman</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
