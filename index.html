@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Afnan Rahman — Visual Designer & Web Developer</title>
+  <meta name="description" content="Responsive HTML/CSS/JS websites, brand visuals, launch ATS CV bonus, and standalone CV redesigns by Afnan Rahman." />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -15,12 +16,20 @@
   <header class="navbar">
     <div class="container nav-content">
       <a href="#" class="logo">Afnan Rahman<span class="dot">.</span></a>
-      <nav>
+
+      <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav id="primaryNav">
         <ul class="nav-links">
           <li><a href="#services">Services</a></li>
+          <li><a href="#offers">Offers</a></li>
           <li><a href="#portfolio">Work</a></li>
           <li><a href="#background">Background</a></li>
-          <li><a href="#contact" class="nav-cta">Hire Me</a></li>
+          <li><a href="#contact" class="nav-cta">Get in Touch</a></li>
         </ul>
       </nav>
     </div>
@@ -32,20 +41,26 @@
       <div class="hero-text">
         <div class="availability-pill">
           <span class="status-dot"></span>
-          Available for Freelance & Select Projects
+          Open for Freelance & Select Projects
         </div>
         <h1>Designing <span class="highlight">distinctive visuals</span> & clean websites that earn trust.</h1>
-        <p class="role-line">Focused on <strong id="dynamicRole">Brand Identity & Print Layouts</strong></p>
+        <p class="role-line">Focused on <strong id="dynamicRole">Clean Responsive Websites</strong></p>
         <p class="subtitle">
-          I'm <strong>Afnan Rahman</strong>—a Visual Designer and Computer Science undergraduate combining print precision with modern web development to help businesses stand out.
+          I'm <strong>Afnan Rahman</strong>—a Visual Designer and Computer Science undergraduate combining structured front-end code with print precision to help founders and professionals stand out.
         </p>
+
+        <div class="launch-banner">
+          <span class="launch-tag">Launch Offer</span>
+          <span>Website packages include a complimentary ATS CV redesign bonus. Standalone CV requests are quoted separately.</span>
+        </div>
+
         <div class="hero-buttons">
-          <a href="#portfolio" class="btn primary">View Selected Work</a>
+          <a href="#offers" class="btn primary">Compare Offers</a>
           <a href="#contact" class="btn secondary">Start a Conversation</a>
         </div>
       </div>
 
-      <!-- Professional Highlights Card -->
+      <!-- Profile Snapshot Card -->
       <aside class="hero-card">
         <div class="card-header">
           <span class="card-eyebrow">Profile Snapshot</span>
@@ -55,7 +70,7 @@
         <ul class="snapshot-list">
           <li>
             <span class="snap-label">Discipline</span>
-            <span class="snap-value">Graphic Design & Web Dev</span>
+            <span class="snap-value">Web Dev & Visual Design</span>
           </li>
           <li>
             <span class="snap-label">Education</span>
@@ -63,11 +78,11 @@
           </li>
           <li>
             <span class="snap-label">Primary Stack</span>
-            <span class="snap-value">Photoshop, HTML/CSS/JS, WordPress</span>
+            <span class="snap-value">HTML/CSS/JS, Photoshop, WordPress</span>
           </li>
           <li>
-            <span class="snap-label">Turnaround</span>
-            <span class="snap-value">Fast, Iterative & Print-Ready</span>
+            <span class="snap-label">Collaboration</span>
+            <span class="snap-value">Direct Email or Your Preferred Platform</span>
           </li>
         </ul>
       </aside>
@@ -80,39 +95,82 @@
       <div class="section-head">
         <span class="eyebrow">Capabilities</span>
         <h2>What I Can Build For You</h2>
-        <p>End-to-end visual assets and responsive web builds tailored to your brand</p>
+        <p>Responsive front-end builds, ATS-ready resumes, and print-safe brand assets</p>
       </div>
 
       <div class="services-grid">
         <div class="service-card">
           <div class="service-num">01</div>
-          <h3>Website Design & Development</h3>
-          <p>Clean, responsive portfolios, landing pages, and WordPress websites built with structured HTML, CSS, and JavaScript.</p>
+          <h3>Responsive Websites & Portfolios</h3>
+          <p>Clean, mobile-friendly portfolio and personal websites built with structured HTML, CSS, and JavaScript—eligible for the launch CV bonus.</p>
         </div>
 
         <div class="service-card">
           <div class="service-num">02</div>
-          <h3>Corporate ID & Business Cards</h3>
-          <p>Print-ready front & back employee ID cards, loyalty cards, and executive visiting cards with balanced typography.</p>
+          <h3>ATS-Friendly CV Redesign</h3>
+          <p>Single-column, parser-friendly CV layouts with clean hierarchy and blank photo framing. Available as a standalone custom quote or bundled perk.</p>
         </div>
 
         <div class="service-card">
           <div class="service-num">03</div>
-          <h3>Menus, Flyers & Brand Visuals</h3>
-          <p>Custom café/bakery menus, logos, and social media graphics crafted in Adobe Photoshop and Canva.</p>
+          <h3>ID Cards, Menus & Brand Visuals</h3>
+          <p>Print-ready front & back ID cards, visiting cards, bakery menus, and social visuals crafted in Adobe Photoshop and Canva.</p>
         </div>
       </div>
 
       <div class="tools-strip">
         <span>Tools & Technologies:</span>
         <div class="tool-tags">
-          <span>Adobe Photoshop</span>
-          <span>Canva</span>
           <span>HTML5 & CSS3</span>
           <span>JavaScript</span>
+          <span>Adobe Photoshop</span>
+          <span>Canva</span>
           <span>WordPress</span>
           <span>Microsoft Azure AI</span>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Offers & Pricing Tracks Section -->
+  <section class="offers" id="offers">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Service Tracks</span>
+        <h2>Packages & Launch Offer</h2>
+        <p>Transparent scope across website bundles and standalone CV requests</p>
+      </div>
+
+      <div class="offers-grid">
+        <article class="offer-card featured-offer">
+          <div class="offer-top">
+            <span class="offer-badge">Featured Bundle</span>
+            <span class="offer-price">Tiered Packages</span>
+          </div>
+          <h3>Responsive Website + ATS CV Bonus</h3>
+          <p class="offer-sub">Best for founders, coaches, and professionals launching a clean web presence.</p>
+          <ul class="offer-list">
+            <li>Mobile-first HTML, CSS & JS pages</li>
+            <li>Project gallery, bio & contact/social links</li>
+            <li>Complimentary ATS CV redesign launch perk</li>
+          </ul>
+          <a href="#contact" class="btn primary full-btn">Start Bundle Inquiry</a>
+        </article>
+
+        <article class="offer-card">
+          <div class="offer-top">
+            <span class="offer-badge soft">Standalone Track</span>
+            <span class="offer-price">Custom Quote</span>
+          </div>
+          <h3>Only ATS CV Redesign</h3>
+          <p class="offer-sub">Scoped separately from website orders—no "free" standalone tier.</p>
+          <ul class="offer-list">
+            <li>Clean single-column ATS parsing layout</li>
+            <li>Typography & section-priority polish</li>
+            <li>Editable/export-ready delivery after scope check</li>
+          </ul>
+          <a href="#contact" class="btn secondary full-btn">Request CV Quote</a>
+        </article>
       </div>
     </div>
   </section>
@@ -127,14 +185,31 @@
       </div>
 
       <div class="filter-buttons">
-        <button class="filter-btn active" data-filter="all">All Projects</button>
-        <button class="filter-btn" data-filter="cards">ID & Business Cards</button>
-        <button class="filter-btn" data-filter="menu">Menu & Print</button>
+        <button type="button" class="filter-btn active" data-filter="all">All Projects</button>
+        <button type="button" class="filter-btn" data-filter="web">Web & CV</button>
+        <button type="button" class="filter-btn" data-filter="cards">ID & Business Cards</button>
+        <button type="button" class="filter-btn" data-filter="menu">Menu & Print</button>
       </div>
 
       <div class="portfolio-grid">
-        <!-- Item 1 -->
-        <article class="portfolio-item" data-category="cards">
+        <!-- Item 1: ATS CV Before/After -->
+        <article class="portfolio-item" data-category="web" data-caption="ATS CV Redesign — Redacted Before/After Preview">
+          <div class="img-wrap">
+            <img src="images/cv-before-after.jpg" alt="ATS CV Redesign Before and After Preview" />
+            <span class="zoom-hint">Click to Expand</span>
+          </div>
+          <div class="item-info">
+            <div class="meta-row">
+              <span class="tag">CV & Launch Perk</span>
+              <span class="tool-used">ATS Single-Column</span>
+            </div>
+            <h3>ATS CV Redesign (Before / After)</h3>
+            <p>Redacted sample showing scannable hierarchy and clean parsing structure—bundled with website orders or quoted separately.</p>
+          </div>
+        </article>
+
+        <!-- Item 2: ID Card -->
+        <article class="portfolio-item" data-category="cards" data-caption="Vertical Employee ID Card Design">
           <div class="img-wrap">
             <img src="images/id-card.jpg" alt="Vertical Employee ID Card Design" />
             <span class="zoom-hint">Click to Expand</span>
@@ -149,8 +224,8 @@
           </div>
         </article>
 
-        <!-- Item 2 -->
-        <article class="portfolio-item" data-category="menu">
+        <!-- Item 3: Cocoa Cloud Menu -->
+        <article class="portfolio-item" data-category="menu" data-caption="Cocoa Cloud — Bakery Menu">
           <div class="img-wrap">
             <img src="images/cocoa-cloud-menu.jpg" alt="Cocoa Cloud Bakery Menu" />
             <span class="zoom-hint">Click to Expand</span>
@@ -174,11 +249,10 @@
       <div class="section-head">
         <span class="eyebrow">Credentials</span>
         <h2>Professional Background & Certifications</h2>
-        <p>Ongoing engineering studies paired with verified industry courses</p>
+        <p>Click any certificate card to view the credential preview</p>
       </div>
 
       <div class="credentials-grid">
-        <!-- Academic Card -->
         <div class="cred-card featured-cred">
           <span class="cred-badge">Current Studies</span>
           <h3>B.Sc. in Computer Science & Engineering (Pursuing)</h3>
@@ -188,59 +262,93 @@
           </p>
         </div>
 
-        <!-- Certifications Stack -->
         <div class="cert-stack">
-          <div class="cred-card">
-            <span class="cred-date">June 2026 • Coursera</span>
+          <button
+            type="button"
+            class="cred-card cert-clickable"
+            data-cert="images/cert-wordpress.jpg"
+            data-caption="Coursera • Build a Free Website with WordPress (June 2026)"
+          >
+            <div class="cert-top">
+              <span class="cred-date">June 2026 • Coursera</span>
+              <span class="cert-view">View Certificate &rarr;</span>
+            </div>
             <h3>Build a Free Website with WordPress</h3>
             <p class="cred-desc">Website setup, layout customization, and publishing workflows.</p>
-          </div>
+          </button>
 
-          <div class="cred-card">
-            <span class="cred-date">June 2026 • Coursera</span>
+          <button
+            type="button"
+            class="cred-card cert-clickable"
+            data-cert="images/cert-canva-linkedin.jpg"
+            data-caption="Coursera • Graphic Design: Pop Your LinkedIn with 3D Effect Using Canva (June 2026)"
+          >
+            <div class="cert-top">
+              <span class="cred-date">June 2026 • Coursera</span>
+              <span class="cert-view">View Certificate &rarr;</span>
+            </div>
             <h3>Graphic Design: Pop Your LinkedIn with 3D Effect Using Canva</h3>
             <p class="cred-desc">Visual composition, depth effects, and personal branding graphics.</p>
-          </div>
+          </button>
 
-          <div class="cred-card">
-            <span class="cred-date">May 2026 • Microsoft Learn</span>
+          <button
+            type="button"
+            class="cred-card cert-clickable"
+            data-cert="images/cert-azure-ai.jpg"
+            data-caption="Microsoft Learn • Get Started with AI in Azure (May 2026)"
+          >
+            <div class="cert-top">
+              <span class="cred-date">May 2026 • Microsoft Learn</span>
+              <span class="cert-view">View Certificate &rarr;</span>
+            </div>
             <h3>Get Started with AI in Azure</h3>
             <p class="cred-desc">Foundational cloud AI concepts and modern digital workflows.</p>
-          </div>
+          </button>
         </div>
       </div>
     </div>
   </section>
-
-  <!-- Contact / CTA Section -->
+  
+    <!-- Contact / CTA Section -->
   <section class="contact" id="contact">
     <div class="container">
       <div class="contact-card">
         <span class="eyebrow light">Let's Work Together</span>
-        <h2>Have a design or website project in mind?</h2>
-        <p>Send your requirements directly via email or invite me to your project on Freelancer or Upwork.</p>
+        <h2>Have a website, bundle, or CV request in mind?</h2>
+        <p>You can contact me through whichever freelance platform you already use, or send your scope directly by email.</p>
 
         <div class="email-row">
           <span id="emailText">afnan.dhakabd@gmail.com</span>
           <button type="button" class="copy-btn" id="copyEmailBtn">Copy Email</button>
         </div>
 
+        <p class="platform-note">
+          Prefer working inside a marketplace? Feel free to message me on whichever platform you have an account with and share your project brief.
+        </p>
+
         <div class="social-links">
-          <a href="https://www.freelancer.com/u/AFNAN824" target="_blank" rel="noopener noreferrer" class="profile-link">
-            Hire on Freelancer.com &rarr;
+          <a href="https://www.fiverr.com/s/WeoLrk5" target="_blank" rel="noopener noreferrer" class="profile-link">
+            Fiverr &rarr;
           </a>
-          <a href="https://www.upwork.com/freelancers/~0189575ce4a8aa83d3?mp_source=share" target="_blank" rel="noopener noreferrer" class="profile-link">
-            Hire on Upwork &rarr;
+          <a href="https://www.upwork.com/freelancers/~0189575ce4a8aa83d3?mp_source=share" target="_blank" rel="noopener noreferrer" class="profile-link secondary-link">
+            Upwork &rarr;
+          </a>
+          <a href="https://www.freelancer.com/u/AFNAN824" target="_blank" rel="noopener noreferrer" class="profile-link secondary-link">
+            Freelancer.com &rarr;
           </a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Image Preview Modal -->
-  <div class="modal" id="imageModal">
-    <span class="close-modal" id="closeModal">&times;</span>
-    <img class="modal-content" id="modalImg" alt="Project Full Preview" />
+
+  <!-- Image & Certificate Preview Modal -->
+  <div class="modal" id="imageModal" role="dialog" aria-modal="true" aria-label="Preview">
+    <button type="button" class="close-modal" id="closeModal" aria-label="Close preview">&times;</button>
+    <figure class="modal-figure">
+      <img class="modal-content" id="modalImg" alt="Full Preview" />
+      <figcaption class="modal-caption" id="modalCaption"></figcaption>
+    </figure>
   </div>
 
   <footer>
