@@ -1,8 +1,9 @@
 // Dynamic Role Rotator
 const roles = [
+  'Clean Responsive Websites',
+  'ATS CV & Launch Bundles',
   'ID & Print Layouts',
-  'Menus & Brand Visuals',
-  'Clean Responsive Websites'
+  'Menus & Brand Visuals'
 ];
 const roleElement = document.getElementById('dynamicRole');
 let roleIndex = 0;
@@ -18,6 +19,24 @@ if (roleElement) {
   }, 2600);
 }
 
+// Mobile Navigation Toggle
+const menuToggle = document.getElementById('menuToggle');
+const primaryNav = document.getElementById('primaryNav');
+
+if (menuToggle && primaryNav) {
+  menuToggle.addEventListener('click', () => {
+    const isOpen = primaryNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', String(isOpen));
+  });
+
+  primaryNav.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+      primaryNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded', 'false');
+    });
+  });
+}
+
 // Category Filter
 const filterBtns = document.querySelectorAll('.filter-btn');
 const portfolioItems = document.querySelectorAll('.portfolio-item');
@@ -30,36 +49,61 @@ filterBtns.forEach(btn => {
     const filter = btn.getAttribute('data-filter');
 
     portfolioItems.forEach(item => {
-      if (filter === 'all' || item.getAttribute('data-category') === filter) {
-        item.style.display = 'block';
-      } else {
-        item.style.display = 'none';
-      }
+      const matches = filter === 'all' || item.getAttribute('data-category') === filter;
+      item.style.display = matches ? 'block' : 'none';
     });
   });
 });
 
-// Image Modal Preview
+// Shared Image & Certificate Modal Preview
 const modal = document.getElementById('imageModal');
 const modalImg = document.getElementById('modalImg');
+const modalCaption = document.getElementById('modalCaption');
 const closeModal = document.getElementById('closeModal');
+
+function openModal(src, alt, caption) {
+  if (!modal || !modalImg || !src) return;
+  modal.style.display = 'flex';
+  modalImg.src = src;
+  modalImg.alt = alt || caption || 'Preview';
+  if (modalCaption) {
+    modalCaption.textContent = caption || alt || '';
+  }
+}
 
 portfolioItems.forEach(item => {
   item.addEventListener('click', () => {
     const img = item.querySelector('img');
-    modal.style.display = 'flex';
-    modalImg.src = img.src;
+    if (!img) return;
+    openModal(img.src, img.alt, item.getAttribute('data-caption') || img.alt);
   });
 });
 
-closeModal.addEventListener('click', () => {
-  modal.style.display = 'none';
+const certButtons = document.querySelectorAll('.cert-clickable');
+certButtons.forEach(btn => {
+  btn.addEventListener('click', () => {
+    const certSrc = btn.getAttribute('data-cert');
+    const caption = btn.getAttribute('data-caption') || 'Certificate Preview';
+    openModal(certSrc, caption, caption);
+  });
 });
 
-modal.addEventListener('click', (e) => {
-  if (e.target === modal) {
-    modal.style.display = 'none';
-  }
+function hideModal() {
+  if (modal) modal.style.display = 'none';
+}
+
+if (closeModal) {
+  closeModal.addEventListener('click', hideModal);
+}
+
+if (modal) {
+  modal.addEventListener('click', (e) => {
+    if (e.target === modal) hideModal();
+  });
+}
+
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') hideModal();
 });
 
 // Copy Email Helper
@@ -68,12 +112,22 @@ const emailText = document.getElementById('emailText');
 
 if (copyEmailBtn && emailText) {
   copyEmailBtn.addEventListener('click', () => {
-    navigator.clipboard.writeText(emailText.textContent.trim()).then(() => {
-      const originalText = copyEmailBtn.textContent;
+    const text = emailText.textContent.trim();
+    const originalText = copyEmailBtn.textContent;
+
+    const showCopied = () => {
       copyEmailBtn.textContent = 'Copied!';
       setTimeout(() => {
         copyEmailBtn.textContent = originalText;
       }, 1500);
-    });
+    };
+
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(text).then(showCopied).catch(() => {
+        copyEmailBtn.textContent = 'Copy manually';
+      });
+    } else {
+      copyEmailBtn.textContent = 'Copy manually';
+    }
   });
 }
