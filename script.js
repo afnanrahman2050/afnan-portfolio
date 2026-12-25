@@ -1,9 +1,9 @@
 // Dynamic Role Rotator
 const roles = [
   'Clean Responsive Websites',
+  'Ordering Stores & Sheet Sync',
   'ATS CV & Launch Bundles',
-  'ID & Print Layouts',
-  'Menus & Brand Visuals'
+  'ID & Print Layouts'
 ];
 const roleElement = document.getElementById('dynamicRole');
 let roleIndex = 0;
@@ -50,8 +50,18 @@ filterBtns.forEach(btn => {
 
     portfolioItems.forEach(item => {
       const matches = filter === 'all' || item.getAttribute('data-category') === filter;
-      item.style.display = matches ? 'block' : 'none';
+      item.style.display = matches ? 'flex' : 'none';
     });
+  });
+});
+
+// Pre-fill Contact Brief When Clicking "Order Similar Site"
+const contactBrief = document.getElementById('contactBrief');
+document.querySelectorAll('.card-order-link').forEach(link => {
+  link.addEventListener('click', () => {
+    if (contactBrief) {
+      contactBrief.textContent = 'Copy my email or message me on your preferred platform with your requirements.';
+    }
   });
 });
 
@@ -64,7 +74,7 @@ const closeModal = document.getElementById('closeModal');
 function openModal(src, alt, caption) {
   if (!modal || !modalImg || !src) return;
   modal.style.display = 'flex';
-  modalImg.src = src;
+  modalImg.src = encodeURI(src);
   modalImg.alt = alt || caption || 'Preview';
   if (modalCaption) {
     modalCaption.textContent = caption || alt || '';
@@ -72,10 +82,11 @@ function openModal(src, alt, caption) {
 }
 
 portfolioItems.forEach(item => {
-  item.addEventListener('click', () => {
+  item.addEventListener('click', (e) => {
+    if (e.target.closest('a')) return;
     const img = item.querySelector('img');
     if (!img) return;
-    openModal(img.src, img.alt, item.getAttribute('data-caption') || img.alt);
+    openModal(img.getAttribute('src'), img.alt, item.getAttribute('data-caption') || img.alt);
   });
 });
 
