@@ -55,7 +55,7 @@ filterBtns.forEach(btn => {
   });
 });
 
-// Pre-fill Contact Brief When Clicking "Order Similar Site"
+// Clean Contact Brief Update
 const contactBrief = document.getElementById('contactBrief');
 document.querySelectorAll('.card-order-link').forEach(link => {
   link.addEventListener('click', () => {
@@ -81,9 +81,18 @@ function openModal(src, alt, caption) {
   }
 }
 
+document.querySelectorAll('.variant-btn').forEach(btn => {
+  btn.addEventListener('click', (e) => {
+    e.stopPropagation();
+    const variantSrc = btn.getAttribute('data-variant-src');
+    const variantCaption = btn.getAttribute('data-variant-caption') || 'Card Variant Preview';
+    openModal(variantSrc, variantCaption, variantCaption);
+  });
+});
+
 portfolioItems.forEach(item => {
   item.addEventListener('click', (e) => {
-    if (e.target.closest('a')) return;
+    if (e.target.closest('a, button')) return;
     const img = item.querySelector('img');
     if (!img) return;
     openModal(img.getAttribute('src'), img.alt, item.getAttribute('data-caption') || img.alt);
